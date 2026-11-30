@@ -14,6 +14,7 @@ import CustomCursor from "@/components/CustomCursor";
 import ScrollProgress from "@/components/ScrollProgress";
 import IntroLoader from "@/components/IntroLoader";
 import ThemeToggle from "@/components/ThemeToggle";
+import ChatWidget from "@/components/ChatWidget";
 import { CONTACT_EMAIL, LINKEDIN_URL, OFFICE_ADDRESS } from "@/lib/site";
 import SmoothScrollProvider from "@/components/SmoothScrollProvider";
 import CookieConsent from "@/components/CookieConsent";
@@ -192,6 +193,7 @@ export default function RootLayout({
               </main>
               <Footer />
               <ThemeToggle />
+              <ChatWidget />
             </div>
           </div>
         </SmoothScrollProvider>
