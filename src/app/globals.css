@@ -136,28 +136,6 @@ body {
   cursor: default;
 }
 
-/* Hide default cursor on desktop when CustomCursor is active */
-@media (min-width: 768px) and (pointer: fine) {
-  body, a, button, input, textarea, select {
-    cursor: none !important;
-  }
-}
-
-.custom-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: #ffffff;
-  mix-blend-mode: difference;
-  pointer-events: none;
-  z-index: 100000;
-  will-change: transform, width, height;
-  transform-origin: center center;
-}
-
 .app-root {
   position: relative;
   min-height: 100vh;
@@ -1880,11 +1858,6 @@ html[data-theme="light"] .case-study-detail-diagram-stage {
 .case-study-detail-visual-play:focus-visible {
   outline: 2px solid var(--accent-light);
   outline-offset: 4px;
-}
-
-/* Custom cursor sits above the video modal (modal z-index: 100001). */
-body.case-study-video-modal-open .custom-cursor {
-  z-index: 100010;
 }
 
 .case-study-video-modal {

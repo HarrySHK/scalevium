@@ -10,7 +10,6 @@ const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
 });
 import Footer from "@/components/Footer";
-import CustomCursor from "@/components/CustomCursor";
 import ScrollProgress from "@/components/ScrollProgress";
 import IntroLoader from "@/components/IntroLoader";
 import ThemeToggle from "@/components/ThemeToggle";
@@ -185,7 +184,6 @@ export default function RootLayout({
             <IntroLoader />
             <div className="app-chrome">
               <div className="noise-overlay" aria-hidden="true" />
-              <CustomCursor />
               <ScrollProgress />
               <Navbar />
               <main id="main-content" className="main-content-target" tabIndex={-1} style={{ position: "relative", zIndex: 2 }}>
