@@ -166,7 +166,6 @@ export default function ChatWidget() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
-
   const messagesRef = useRef<ChatMessage[]>([]);
   const abortRef = useRef<AbortController | null>(null);
   const listRef = useRef<HTMLDivElement>(null);
@@ -394,7 +393,7 @@ export default function ChatWidget() {
               <h2 className="chat-title">Scalevium Assistant</h2>
               <p className="chat-subtitle">
                 <span className="chat-status-dot" aria-hidden="true" />
-                Powered by Gemini
+                AI assistant
               </p>
             </div>
             {messages.length > 0 && (
